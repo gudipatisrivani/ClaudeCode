@@ -42,4 +42,11 @@ particles.js → bullet.js → renderer.js → player.js → enemy.js → level.
 
 ## Git workflow
 
-Commit and push to GitHub after every meaningful change. The remote is `origin/main` on `https://github.com/gudipatisrivani/ClaudeCode`.
+**Commit and push after every meaningful unit of work** — a feature added, a bug fixed, a file created or significantly changed. Never leave work uncommitted at the end of a session.
+
+- Stage only the files relevant to the change (avoid `git add .`)
+- Write concise, present-tense commit messages that describe what changed and why (e.g. `Add shield power-up to player`, not `changes`)
+- Always push immediately after committing: `git push`
+- Remote: `origin/main` → `https://github.com/gudipatisrivani/ClaudeCode`
+
+This ensures the project is always recoverable and easy to revert to any prior state.
